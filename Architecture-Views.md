@@ -1,6 +1,6 @@
 ### Component Diagram
 
-https://github.com/Sbonis/Asihambeni-/blob/master/Diagrams/Component%20Diagram.png
+![](https://github.com/Sbonis/Asihambeni-/blob/master/Diagrams/Component%20Diagram.png)
 
 ### Deployment Diagram
 
